@@ -32,6 +32,8 @@ urlpatterns = [
     path("research/generate/<str:pan>/",  views.research_generate_client, name="research_generate"),
     path("research/clear-cache/",         views.research_clear_cache, name="research_clear_cache"),
     path("research/fund/<str:scheme_code>/", views.research_fund, name="research_fund"),
+    # ── Reports ──
+    path("reports/",                      views.reports_view,     name="reports"),
     # ── Client portfolio drilldown ──
     path("<str:pan>/", views.client_detail, name="detail"),
     path("<str:pan>/transactions/", views.all_transactions, name="transactions"),
