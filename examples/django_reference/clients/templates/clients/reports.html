@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Reports · openreversefeed{% endblock %}
+{% block crumb_root %}Workspace{% endblock %}
+{% block crumb_leaf %}Reports{% endblock %}
+
+{% block content %}
+<style>
+  .rp-head h1 { margin: 0 0 0.2rem 0; font-size: 1.4rem; font-weight: 700;
+                letter-spacing: -0.02em; }
+  .rp-head p  { margin: 0 0 0.85rem 0; color: var(--muted-strong); font-size: 0.78rem; }
+  .rp-empty   { background: var(--bg-card); border: 1px solid var(--border);
+                border-radius: 8px; padding: 2rem; text-align: center;
+                color: var(--fg-dim); font-size: 0.85rem; }
+</style>
+
+<div class="rp-head">
+  <h1>Reports</h1>
+  <p>Generate and download reports across your book.</p>
+</div>
+
+<div class="rp-empty">No reports yet. This page is ready for the first one.</div>
+{% endblock %}

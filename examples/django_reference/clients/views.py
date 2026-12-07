@@ -797,6 +797,11 @@ def research_rules_view(request):
     )
 
 
+def reports_view(request):
+    """Reports landing page (placeholder until reports are built)."""
+    return render(request, "clients/reports.html", {"active": "reports"})
+
+
 def research_fund(request, scheme_code: str):
     """Single-fund deep-dive — NAV trend chart + stats.
 
